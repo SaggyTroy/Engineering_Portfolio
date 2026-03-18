@@ -1,92 +1,107 @@
 ---
-date: 2025-11-03 07:17:45
+date: 2026-03-09 07:17:45
 layout: post
-title: "L4TE | Microneedle Medical Devices"
-subtitle: Research Internship Overview
-description: Research and development of microneedle array patches to advance long-term drug delivery systems.
-image: /assets/img/uploads/microneedles.png
-optimized_image: /assets/img/uploads/microneedles.png
-category: internships
+title: "Mechanical Metamaterials: Schwarz P Unit Cell Design"
+subtitle: Mechanics and Materials Nanolab Project Overview
+description: Design of a Schwarz P mechanical metamaterial structure to attain higher stiffness to weight ratios than traditional materials
+image: /assets/img/uploads/sp.png
+optimized_image: /assets/img/uploads/sp.png
+category: 2.002 Project
 tags:
-    - medical_devices
-    - research
-    - microfabrication
+    - architected Materials
+    - FEA
+    - nanofabrication
+    - materials
+
 author: josephmei
 paginate: false
 ---
 
 <div style="padding-left:170px;padding-right:170px;">
     <div style="display:flex;align-items:flex-start;gap:1rem;flex-wrap:wrap;box-sizing:border-box;justify-content:center;align-items:center;">
-        <img src="/assets/img/uploads/l4te_cropped.png" alt="Featured image" class="post-cover" style="max-width:400px;width:100%;height:auto;flex:0 0 320px;display:block;margin:0 8px 0 0;">
+        <img src="/assets/img/uploads/sp.png" alt="Featured image" class="post-cover" style="max-width:400px;width:100%;height:auto;flex:0 0 320px;display:block;margin:0 8px 0 0;">
         <div style="flex:1;min-width:220px;border:1px solid #e6e6e6;padding:16px;background:#fbfbfb;border-radius:6px;box-sizing:border-box;">
             <h3 style="margin:0 0 0.5rem;padding-top: 0;">Introduction</h3>
-            <p style="margin:0;">Since December 2024, I have been conducting part-time research at the <a href="https://www.l4te.org/">Laboratory of Translational Engineering</a>. My work focuses on the design, fabrication, and testing of <strong>Microneedle Array Patches (MAPs)</strong>. The MAPs team develops <strong>implantable microneedle-based medical devices</strong> as unobtrusive, self-administered long-term contraceptives to <strong>enhance accessibility in developing nations</strong>. My role centers on streamlining manufacturing processes to accelerate testing and iteration of the microneedle patches</p>
+            <p style="margin:0;">Most traditional materials in existence follow a general trend of being dense and stiff (e.g. diamond and metals) or light and not stiff (e.g. foam). <strong>Thus, there exists a missing niche for low density, stiff materials which can be filled by mechanical meta-materials.</strong> These materials have specifically engineered 3D micro/nanostructures to attain properties that all existing materials fail to achieve. By utilizing the geometry and lattice structures of individual unit cells, stiff materials composed almost entirely of air can be created. <strong>My project focuses on a Schwarz P unit cell design to achieve the geometric properties required to attain this high stiffness-to-weight ratios.</strong></p>
         </div>
     </div>
     <div style="flex:0;">
-        <h2 style="margin:0 0 0.5rem; text-align: center; padding-top:20px;">Research Overview</h2>
-        <p style="margin:0">The design and optimization of fully implantable, polymer-based microneedle array patches for 6-month contraceptive delivery focuses on three core challenges:</p>
+        <h2 style="margin:0 0 0.5rem; text-align: center; padding-top:20px;">Design Overview</h2>
+        <p style="margin:0"><strong>For this Nanolab Challenge, the goal is to design the stiffest and toughest architected material possible when placed under quasi-static compression to 5% strain. The structure will be created using nanoscale 3D printing tools to validate the design. The design constraints are as follows: </strong></p>
         <ul style="margin:10px;">
-            <li style="padding:0;"><strong>Skin insertion & base separation</strong>: Identified and characterized biocompatible, rapidly dissolving polymers that enable reliable microneedle insertion and clean detachment from the backing layer upon application. </li>
-            <li style="padding:0;"><strong>Controlled long-term release</strong>: Performed bench-top release kinetics and compaction studies to achieve zero-order drug release over 180+ days, increasing drug loading efficiency by >50%.</li>
-            <li style="padding:0;"><strong>Scalable manufacturing</strong>: Developed precision silicone molds and vacuum compression molding protocols, reducing per-patch production time and boosting component yield.</li>
+            <li style="padding:0;">Cubic "unit cell" of side length 10mm</li>
+            <li style="padding:0;">Faces must be periodic</li>
+            <li style="padding:0;">No closed volumes within the unit cell</li>
+            <li style="padding:0;">Relative density between 20% and 25%</li>
+            <li style="padding:0;">Surpass the performance (stiffness and toughness) of the reference structure, a Tetrakaidecahedron unit cell.</li>
         </ul>
-        <p style="margin:0">Additionally, the microneedle array patches are fabricated at the <strong>micron scale</strong>, demanding extreme precision in both engineering and quality control to achieve viable yields. Through systematic root-cause analysis, we identified and eliminated previously catastrophic micron-level defects that had plagued production. This effort honed an <strong>exceptional eye for detail</strong>, <strong>a disciplined approach to scrutinizing every process parameter</strong>, and <strong>deep expertise in microfabrication troubleshooting and defect mitigation</strong>.
-        </p>
         <div style="display:flex;align-items:flex-start;gap:1rem;flex-wrap:wrap;box-sizing:border-box;justify-content:center;align-items:center;">
-            <figure style="flex:1 1 45%;max-width:500px;text-align:center;margin:0;">
-                <img src="/assets/img/uploads/microneedles2.png" alt="Left image"
-                    style="width:100%;height:auto;border-radius:12px;display:block;">
-                <figcaption style="margin-top:5px;font-size:1rem;color:#555;">
-                Isometric View of Microneedle Patch
-                </figcaption>
-            </figure>
             <figure style="flex:1 1 45%;max-width:300px;text-align:center;margin:0;">
-                <img src="/assets/img/uploads/microneedles4.jpg" alt="Left image"
+                <img src="/assets/img/uploads/sp_cell.png" alt="Left image"
                     style="width:100%;height:auto;border-radius:12px;display:block;">
                 <figcaption style="margin-top:5px;font-size:1rem;color:#555;">
-                Side Profile and Dimensions of Microneedle
+                Isometric View of Schwarz P Unit Cell
+                </figcaption>
+            </figure>
+            <figure style="flex:1 1 45%;max-width:290px;text-align:center;margin:0;">
+                <img src="/assets/img/uploads/sp_normal.png" alt="Left image"
+                    style="width:100%;height:auto;border-radius:12px;display:block;">
+                <figcaption style="margin-top:5px;font-size:1rem;color:#555;">
+                Orthogonal View of Scwarz P Unit Cell Face
+                </figcaption>
+            </figure>
+            <figure style="flex:1 1 45%;max-width:280px;text-align:center;margin:0;">
+                <img src="/assets/img/uploads/sp2x2x2.png" alt="Left image"
+                    style="width:100%;height:auto;border-radius:12px;display:block;">
+                <figcaption style="margin-top:5px;font-size:1rem;color:#555;">
+                Trimetric View of Schwarz P 2x2x2 Array
                 </figcaption>
             </figure>
         </div>
-        <h2 style="margin:0 0 0.5rem; text-align: center; padding-top:20px;">My Contributions + Takeaways</h2>
+        <p><strong>The Schwarz P surface is a triply periodic minimal surface widely used in engineering and biomedicine. I chose to model my unit cube after this structure for several reasons:</strong></p>
+        <ul style="margin:10px;">
+            <li style="padding:0;"><strong>High Area Moment of Inertia</strong>: The hollow cylindrical faces generates a high area moment of inertia that increases the stiffness of the material.</li>
+            <li style="padding:0;"><strong>Continuous Surface Curvatures</strong>: The continuous contours of the Schwarz P design helps dissipate energy efficiently and minimizes stress concentrations.</li>
+            <li style="padding:0;"><strong>Axial Loading Pathway</strong>: The Schwarz P design causes the forces being transmitted through the structure to follow an axial loading behavior (compared to transverse loading), which generates higher stiffness to density ratios.</li>
+        </ul>
+        <p style="margin:0">To create the CAD, I used <strong>surface modeling extrusions</strong> to draw the curvature profiles, which I then mirrored and thickened to create the final structure. All the dimensions are <strong>parameterized</strong>, so I can manipulate the diameters and thicknesses to find the optimal geometric configuration. A linear pattern was then used to create the 2x2x2 array of cells.
+        </p>
+        <h2 style="margin:0 0 0.5rem; text-align: center; padding-top:20px;">Simulation Results</h2>
+        <p style="margin:0"><strong>To determine the stiffness of the Schwarz P design, I ran an FEA simulation on the structure. The simulation uses the following parameters:</strong></p>
+        <ul style="margin:10px;">
+            <li style="padding:0;"><strong>Material Properties:</strong> Young's Modulus E = 2750 MPa, Poisson’s ratio ν = 0.4, and Density ρ = 1100 kg/m^3</li>
+            <li style="padding:0;"><strong>Loading Conditions:</strong> Fix one face and apply a 5% compressive strain on the other face.</li>
+        </ul>
         <div style="display:flex;align-items:flex-start;gap:1rem;flex-wrap:wrap;box-sizing:border-box;justify-content:center;align-items:center;">
-            <p style="margin:0;">The MAPs team embraces an <strong>iterative engineering design approach</strong>&mdash;designing, prototyping, testing, and refining until we reach a minimum viable product. <strong>Rapid fabrication</strong> and <strong>experimentatal feedback</strong> are thus central to our progress, with every in-vivo result directly shaping the next design iteration.</p>
-            <div style="flex:1;min-width:220px;border:1px solid #e6e6e6;padding:16px;background:#fbfbfb;border-radius:6px;box-sizing:border-box;padding-top:15px;padding-bottom:0px">
-                <p style="margin:0;padding:10px">
-                As the primary manufacturer for the microneedle devices, my contributions include:
-                <ul style="margin:0px;padding-left:30px;">
-                    <li style="padding:0;margin:0">Creating new precision silicone molds for every major design revision </li>
-                    <li style="padding:0"> Maintaining continuous stock of test articles to support aggressive biweekly in vivo studies</li>
-                    <li style="padding:0">Evaluating new polymer materials for integration into fabrication workflows</li>
-                    <li style="padding:0">Continuously updating and documenting standardized manufacturing procedures in the lab-wide traveler guide</li>
-                    <li style="padding:0">Designing and fabricating tooling for rimless device variants</li>
-                </ul>
-                </p>
-            </div>
-            <figure style="flex:1 1 45%;max-width:350px;text-align:center;margin:0;">
-                <img src="/assets/img/uploads/molds.jpg" alt="Left image"
+            <figure style="flex:1 1 45%;max-width:250px;text-align:center;margin:0;">
+                <img src="/assets/img/uploads/sp_vm.png" alt="Left image"
                     style="width:100%;height:auto;border-radius:12px;display:block;">
                 <figcaption style="margin-top:5px;font-size:1rem;color:#555;">
-                    New Silicone Molds Curing
+                Von Mises Plot of Schwarz P Unit Cell
+                </figcaption>
+            </figure>
+            <figure style="flex:1 1 45%;max-width:250px;text-align:center;margin:0;">
+                <img src="/assets/img/uploads/sp_rforce.png" alt="Left image"
+                    style="width:100%;height:auto;border-radius:12px;display:block;">
+                <figcaption style="margin-top:5px;font-size:1rem;color:#555;">
+                Reaction force experienced by Schwarz P Unit Cell
+                </figcaption>
+            </figure>
+            <figure style="flex:1 1 45%;max-width:250px;text-align:center;margin:0;">
+                <img src="/assets/img/uploads/sp2x2x2_vm.png" alt="Left image"
+                    style="width:100%;height:auto;border-radius:12px;display:block;">
+                <figcaption style="margin-top:5px;font-size:1rem;color:#555;">
+                Von Mises Plot of Schwarz P 2x2x2 Array
+                </figcaption>
+            </figure>
+            <figure style="flex:1 1 45%;max-width:250px;text-align:center;margin:0;">
+                <img src="/assets/img/uploads/sp2x2x2_rf.png" alt="Left image"
+                    style="width:100%;height:auto;border-radius:12px;display:block;">
+                <figcaption style="margin-top:5px;font-size:1rem;color:#555;">
+                Reaction force experienced by Schwarz P 2x2x2 Array
                 </figcaption>
             </figure>
         </div>
-        <div style="display:flex;align-items:flex-start;gap:1rem;flex-wrap:wrap;box-sizing:border-box;justify-content:center;align-items:center;margin:20px">
-            <figure style="flex:1 1 45%;max-width:400px;text-align:center;margin:0;">
-                <img src="/assets/img/uploads/invivo.jpg" alt="Left image"
-                    style="width:100%;height:auto;border-radius:12px;display:block;">
-                <figcaption style="margin-top:5px;font-size:1rem;color:#555;">
-                Production for in-vivo 3, which required 200+ 5x5 microneedle array patches
-                </figcaption>
-            </figure>
-            <div style="flex:1;min-width:220px;border:1px solid #e6e6e6;padding:16px;background:#fbfbfb;border-radius:6px;box-sizing:border-box;padding-top:10px;padding-bottom:0px">
-                <p style="margin:0;padding:10px">
-                Beyond technical contributions, the role sharpened <strong>indispensable soft skills in a high-stakes environment</strong>. Constantly evolving design requirements driven by biweekly minipig studies demanded <strong>extreme adaptability</strong>, <strong>composure amid repeated setbacks</strong>, and <strong>unwavering precision</strong> when even sub-micron defects can derail an experiment. And navigating the lab’s workflow, from maintaining traveler documents and inventory spreadsheets to coordinating through daily morning meetings, has deepened my understanding of how <strong>structured communication and collaboration drive successful research</strong>.
-                </p>
-            </div>
-        </div>
-        <p style="margin:0px;padding-top:10px">
-        All in all, I am eternally grateful for the wonderful MAPs family, supporting me as mentors, co-workers, and friends, and pushing me to become the person I am today. </p>
-        <img src="/assets/img/uploads/maps3.jpg" alt="Featured image" style="max-width:800px;width:100%;height:auto;">
+        <p>Using the reaction force experienced by the face at the fixed interface, I calculated the effective Young's Modulus to determine the effective stiffness of the Schwarz P design. <br><strong>For the unit cell, the effective Young's Modulus E* = 87.6 MPa</strong>, which is over double the reference structure's (E* = 40 MPa). <br><strong>The 2x2x2 array generated a higher stiffness, having an effective Young's Modulus E* = 126.6 MPa</strong>, showing a trend between increasing array size and stiffness.</p>
+        <h2 style="margin:0 0 0.5rem; text-align: center; padding-top:20px;">Fabrication (TO BE CONTINUED)</h2>
     </div>
