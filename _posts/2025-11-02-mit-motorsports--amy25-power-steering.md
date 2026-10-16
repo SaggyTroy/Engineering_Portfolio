@@ -3,14 +3,14 @@ date: 2025-11-02 07:09:18
 layout: post
 title: "MIT Motorsports | AMY25 Power Steering"
 subtitle: Design Binder
-description: Design of novel power steering system to autonomously actuate a driverless car.
+description: Design of novel steering system to autonomously actuate a driverless car.
 image: /assets/img/uploads/ps_real.jpg
 optimized_image: /assets/img/uploads/ps_real.jpg
 category: motorsports
 tags:
-    - autonomous_mechanisms
-    - motors
-    - CAD
+    - autonomous
+    - motor_sizing
+    - belts_pulleys
 author: josephmei
 paginate: false
 ---

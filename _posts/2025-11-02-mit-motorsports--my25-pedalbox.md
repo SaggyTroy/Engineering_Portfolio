@@ -9,9 +9,8 @@ optimized_image:
 category: motorsports
 tags:
     - structures
-    - machining
     - ergonomics
-    - CAD
+    - machining
 author: josephmei
 paginate: false
 ---

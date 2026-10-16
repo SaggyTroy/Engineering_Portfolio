@@ -6,11 +6,11 @@ subtitle: Final Project Overview
 description: Bioreactor build to model nutrient consumption of bacterial cellulose production.
 image: /assets/img/uploads/bioreactor.jpg
 optimized_image: /assets/img/uploads/bioreactor.jpg
-category: 2.788 Project
+category: Course Project
 tags:
+    - electronics
     - sensors
     - data_collection
-    - CAD
 author: josephmei
 paginate: false
 ---

@@ -1,6 +1,6 @@
 ---
 layout: category
 title: Personal Projects
-slug: Personal_Projects
+slug: Personal Projects
 description: A category for personal projects.
 ---

@@ -10,7 +10,7 @@ category: Personal Projects
 tags:
     - continuum_mechanics
     - motor_control
-    - CAD
+    - surgical_robots
 author: josephmei
 paginate: false
 ---
